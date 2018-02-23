@@ -1,4 +1,3 @@
-# The Storythings Data Visualisation Process V1.0
 
 > In short: Start with a strong focus, do as much research as you can, organise, summarise and then deliver conclusions in a structured and visually appealing form.
 
