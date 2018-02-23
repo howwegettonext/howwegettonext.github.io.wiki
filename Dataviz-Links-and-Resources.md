@@ -1,5 +1,3 @@
-# Useful Dataviz Tools and Resources
-
 Data collection:
 ----------------
 
