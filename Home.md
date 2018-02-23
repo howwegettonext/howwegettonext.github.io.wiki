@@ -4,4 +4,4 @@ This page is an index for the rest of the wiki. If you have any questions, pleas
 
 ## Contents
 * [The Storythings Dataviz Process](https://github.com/howwegettonext/howwegettonext.github.io/wiki/The-Storythings-Dataviz-Process)
-* [Dataviz Links and Resources]()
+* [Dataviz Links and Resources](https://github.com/howwegettonext/howwegettonext.github.io/wiki/Dataviz-Links-and-Resources)
