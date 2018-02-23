@@ -1,1 +1,1 @@
-![How We Get To Next](http://interactive.howwegettonext.com/2017databreaches/images/next.png)
+![How We Get To Next](https://i.imgur.com/He0ioCG.png)
